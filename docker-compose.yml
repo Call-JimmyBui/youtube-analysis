@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  youtube-analysis:
+    build: .
+    container_name: youtube-analysis-service
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - ELEVENLABS_API_KEY=${ELEVENLABS_API_KEY}
+      - SAPLING_API_KEY=${SAPLING_API_KEY}
+    volumes:
+      - ./results:/app/results
+      - ./screenshots:/app/screenshots
