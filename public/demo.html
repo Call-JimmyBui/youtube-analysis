@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Analysis Service Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Dịch vụ Phân tích YouTube</h1>
+
+    <!-- Form nhập link YouTube -->
+    <form id="analysis-form">
+      <input type="url" id="youtube-url" placeholder="Dán link YouTube vào đây..." required>
+      <button type="submit" id="submit-btn">Phân tích</button>
+    </form>
+
+    <!-- Hộp trạng thái -->
+    <div id="status-box" class="status hidden">Đang xử lý...</div>
+
+    <!-- Kết quả -->
+    <div id="results-container" class="results-container hidden">
+      <h2>Kết quả: <span id="final-status" class="complete">Complete ✅</span></h2>
+      <img id="screenshot-img" src="" alt="Video Screenshot" class="screenshot">
+      <h3>Bản ghi âm (Transcript)</h3>
+      <div id="transcript-output"></div>
+    </div>
+
+    <hr>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
