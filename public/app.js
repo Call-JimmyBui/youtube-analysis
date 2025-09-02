@@ -1,5 +1,5 @@
 
-const API_BASE_URL = 'http://localhost:8080';
+const API_BASE_URL = 'http://103.176.25.40:8080';
 
 const form = document.getElementById('analysis-form');
 const urlInput = document.getElementById('youtube-url');
